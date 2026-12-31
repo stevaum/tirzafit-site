@@ -1,0 +1,127 @@
+/* TirzaFit: páginas por público. Mesma identidade da home (fundo escuro, verde-limão, cards). Mobile primeiro. */
+:root{--bg:#0E1014;--card:#171A21;--card2:#1C2029;--line:#262A33;--lime:#C6F432;--txt:#EDEFF3;--mut:#9AA1AE}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.55;font-size:16px}
+a{color:var(--lime)}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* topo */
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.3px;color:var(--txt);text-decoration:none;white-space:nowrap}
+.logo span{color:var(--lime)}
+header nav{display:flex;gap:16px;align-items:center}
+header nav a{color:var(--mut);text-decoration:none;font-size:15px}
+header nav a:hover{color:var(--txt)}
+header nav .pill{color:var(--bg);background:var(--lime);font-weight:700;padding:8px 14px;border-radius:999px;font-size:14px}
+header nav .esconde{display:none}
+
+/* abas de público */
+.publicos{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 6px}
+.publicos::-webkit-scrollbar{display:none}
+.publicos a{flex:0 0 auto;border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:13.5px;color:var(--mut);text-decoration:none}
+.publicos a[aria-current]{border-color:var(--lime);color:var(--lime)}
+
+/* hero */
+.hero{padding:34px 0 26px}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--mut);margin-bottom:18px}
+h1{font-size:clamp(32px,8.4vw,54px);line-height:1.08;margin:0 0 16px;letter-spacing:-1px}
+h1 em,h2 em{font-style:normal;color:var(--lime)}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--mut);margin:0 0 26px;max-width:640px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--lime);color:#0E1014;font-weight:700;padding:15px 22px;border-radius:14px;font-size:17px;text-decoration:none;text-align:center}
+.btn small{display:block;font-weight:500;font-size:12px;opacity:.75;line-height:1.1}
+.btn.sec{background:transparent;color:var(--txt);border:1px solid var(--line);font-weight:600}
+.btn.cheio{width:100%}
+.nota{font-size:13.5px;color:var(--mut);margin-top:12px}
+
+/* hero com print */
+.hero-g{display:grid;gap:28px;align-items:center}
+.cel{width:min(270px,72vw);margin:0 auto;border:8px solid #22262F;border-radius:34px;overflow:hidden;background:#000;box-shadow:0 20px 60px rgba(0,0,0,.45),0 0 0 1px #2E333D}
+.cel img{width:100%;height:auto}
+.legenda{font-size:13px;color:var(--mut);text-align:center;margin-top:10px}
+
+/* seções */
+section{padding:26px 0}
+h2{font-size:clamp(25px,5.6vw,36px);line-height:1.15;margin:0 0 10px;letter-spacing:-.5px}
+.sub{color:var(--mut);margin:0 0 20px;max-width:680px}
+.grid{display:grid;grid-template-columns:1fr;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card .ic{width:40px;height:40px;border-radius:12px;background:rgba(198,244,50,.12);color:var(--lime);display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:12px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--mut);font-size:15px}
+/* celular: ícone ao lado do título, card mais baixo */
+.card:has(> .ic){display:grid;grid-template-columns:40px 1fr;column-gap:14px;align-items:start}
+.card:has(> .ic) .ic{grid-row:span 2;margin:0}
+.card:has(> .ic) h3{align-self:center;min-height:40px;display:flex;align-items:center;margin:0 0 4px}
+.card:has(> .ic) p{grid-column:2}
+.card ul{margin:8px 0 0;padding-left:18px;color:var(--mut);font-size:15px}
+.card li{margin:3px 0}
+.etq{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--lime);margin-bottom:6px}
+.etq.cinza{color:var(--mut)}
+
+/* passos */
+.passos{counter-reset:p;display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.passos li{counter-increment:p;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px 16px 60px;position:relative;color:var(--mut);font-size:15px}
+.passos li strong{color:var(--txt);display:block;font-size:16.5px;margin-bottom:2px}
+.passos li:before{content:counter(p);position:absolute;left:16px;top:16px;width:30px;height:30px;border-radius:10px;background:var(--lime);color:#0E1014;font-weight:800;display:flex;align-items:center;justify-content:center}
+
+/* duas colunas print + texto */
+.duo{display:grid;gap:22px;align-items:center}
+.relogio{width:min(220px,60vw);margin:0 auto;border-radius:30px;border:10px solid #22262F;overflow:hidden;box-shadow:0 0 0 1px #2E333D}
+.mapa{border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+
+/* números com fonte */
+.num{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.num b{display:block;font-size:30px;line-height:1.1;color:var(--lime);letter-spacing:-.5px;margin-bottom:6px}
+.num p{margin:0 0 8px;color:var(--txt);font-size:15px}
+.num a{font-size:13px;color:var(--mut)}
+
+/* tabela de planos */
+.planos{display:grid;gap:14px}
+.plano{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.plano.dest{border-color:rgba(198,244,50,.55)}
+.plano h3{margin:0 0 4px;font-size:20px}
+.plano .pq{color:var(--mut);font-size:14px;margin:0 0 10px}
+.plano ul{margin:0;padding-left:18px;color:var(--mut);font-size:15px}
+.plano li{margin:4px 0}
+
+/* roadmap */
+.linha{display:grid;gap:12px}
+.fase{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.fase h3{margin:2px 0 4px;font-size:17px}
+.fase p{margin:0;color:var(--mut);font-size:15px}
+
+/* chamada final */
+.contato{background:linear-gradient(135deg,rgba(198,244,50,.14),rgba(198,244,50,.03));border:1px solid rgba(198,244,50,.35);border-radius:22px;padding:26px 20px;margin:20px 0}
+.contato h2{margin-bottom:8px}
+.contato p{color:var(--mut);margin:0 0 18px}
+
+.aviso{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--lime);border-radius:14px;padding:18px 20px;margin:22px 0;color:var(--mut);font-size:15px}
+.aviso strong{color:var(--txt)}
+
+footer{border-top:1px solid var(--line);margin-top:30px;padding:28px 0 46px;color:var(--mut);font-size:14px}
+footer .cols{display:grid;grid-template-columns:1fr;gap:22px}
+footer h4{color:var(--txt);margin:0 0 8px;font-size:15px}
+footer p{margin:0 0 5px}
+footer a{color:var(--mut)}
+footer a:hover{color:var(--lime)}
+
+@media (min-width:720px){
+  header nav .esconde{display:inline}
+  .hero{padding:52px 0 36px}
+  .hero-g{grid-template-columns:1.25fr .75fr}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .card:has(> .ic){display:block}
+  .card:has(> .ic) .ic{margin-bottom:12px}
+  .card:has(> .ic) h3{min-height:0;display:block;margin:0 0 6px}
+  .grid.tres{grid-template-columns:repeat(3,1fr)}
+  .duo{grid-template-columns:1fr 1fr}
+  .duo.inv > :first-child{order:2}
+  .planos{grid-template-columns:repeat(3,1fr)}
+  .linha{grid-template-columns:repeat(3,1fr)}
+  .passos{grid-template-columns:repeat(3,1fr)}
+  .contato{padding:36px 34px}
+  footer .cols{grid-template-columns:repeat(4,1fr)}
+}
