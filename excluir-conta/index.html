@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TirzaFit · Excluir conta e dados</title>
+<meta name="description" content="Como apagar a sua conta do TirzaFit e todos os dados, pelo app ou por esta página.">
+<link rel="canonical" href="https://tirzafit.com.br/excluir-conta/">
+<meta name="theme-color" content="#0E1014">
+<style>
+:root{--bg:#0E1014;--card:#171A21;--line:#262A33;--lime:#C6F432;--txt:#EDEFF3;--mut:#9AA1AE;--red:#FF6B6F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:var(--lime)}
+main{max-width:780px;margin:0 auto;padding:22px 20px 70px}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:6px 0 18px;border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:22px;color:var(--txt);text-decoration:none}.logo span{color:var(--lime)}
+nav a{color:var(--mut);text-decoration:none;margin-left:14px;font-size:14px}nav a.on{color:var(--lime)}
+h1{font-size:30px;line-height:1.15;margin:26px 0 6px}
+h2{font-size:20px;margin:32px 0 8px;padding-bottom:4px;border-bottom:2px solid var(--lime)}
+h3{font-size:16px;margin:20px 0 4px}
+.mut{color:var(--mut);font-size:14px}
+.aviso{background:#1f2410;border:1px solid #4a5a12;border-radius:14px;padding:14px 16px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0}th,td{border-top:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}th{color:var(--mut);font-weight:600}
+ul,ol{padding-left:22px}li{margin:4px 0}
+label{display:block;color:var(--mut);font-size:14px;font-weight:600;margin:12px 0 0}
+input,textarea{display:block;width:100%;margin-top:6px;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:12px;color:var(--txt);padding:12px;font:inherit}
+.btn{display:inline-block;background:var(--lime);color:#0E1014;border:0;border-radius:999px;padding:13px 22px;font-weight:800;font-size:16px;cursor:pointer;margin-top:14px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.ok{color:var(--lime);font-weight:700}.erro{color:var(--red);font-weight:700}
+.hp{position:absolute;left:-9999px}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+</style></head>
+<body><main>
+<header><a class="logo" href="/">Tirza<span>Fit</span></a><nav><a href="/privacidade/">Privacidade</a><a href="/termos/">Termos de uso</a><a href="/cancelamento/">Assinatura e cancelamento</a><a href="/excluir-conta/" class=on>Excluir conta</a></nav></header>
+<h1>Excluir conta e dados</h1>
+<p class="mut">App TirzaFit (Android, com.tirzafit.app) · Versão deste texto: 01/01/2027<br>NORDESTE CLIMATIZACAO E ENGENHARIA (Estevão Fonseca de Lima), CNPJ 32.261.634/0001-94, R. Manoel Justino, 96, Garanhuns-PE, CEP 55298-165 · <a href="mailto:tirzafit.app@gmail.com">tirzafit.app@gmail.com</a></p>
+
+<p>Você pode apagar a sua conta do TirzaFit e todos os dados dela a qualquer momento, de graça. Esta página vale para o
+app <b>TirzaFit</b> (Android, com.tirzafit.app), de NORDESTE CLIMATIZACAO E ENGENHARIA (Estevão Fonseca de Lima).</p>
+
+<div class="card"><h2 style="margin-top:0">1. Pelo app (na hora)</h2>
+<ol>
+<li>Abra o TirzaFit e toque em <b>Perfil</b> (última aba).</li>
+<li>Toque em <b>Minha conta</b>.</li>
+<li>Toque em <b>Apagar minha conta e dados</b> e confirme em <b>Apagar tudo</b>.</li>
+</ol>
+<p>Na mesma hora o app apaga a conta no servidor e tudo o que está no celular. Não dá para desfazer.</p></div>
+
+<div class="card"><h2 style="margin-top:0">2. Sem o app ou sem conseguir entrar</h2>
+<p>Peça aqui. Para ninguém apagar a conta de outra pessoa, confirmamos respondendo para o e-mail da conta e apagamos em até
+<b>15 dias</b>. Você recebe a confirmação por e-mail.</p>
+<form id="f" autocomplete="on">
+<label for="email">E-mail da sua conta no TirzaFit</label>
+<input id="email" type="email" required maxlength="200" placeholder="voce@email.com">
+<label for="motivo">Motivo (opcional)</label>
+<textarea id="motivo" rows="3" maxlength="500"></textarea>
+<input id="site" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" id="enviar" type="submit">Pedir exclusão da conta</button>
+<p id="msg" role="status"></p>
+</form>
+<p class="mut">Prefere e-mail? Escreva para <a href="mailto:tirzafit.app@gmail.com?subject=Excluir%20minha%20conta">tirzafit.app@gmail.com</a> com o assunto
+"Excluir minha conta", de preferência a partir do e-mail cadastrado.</p></div>
+
+<h2>O que é apagado</h2>
+<ul>
+<li>A conta (e-mail e senha) e o aceite dos termos.</li>
+<li>Os dados da assinatura guardados no nosso servidor.</li>
+<li>O contador de leituras por IA e o aceite do termo da IA.</li>
+<li>O relógio conectado e as medidas que ainda estavam no servidor.</li>
+<li>No celular (pelo app): receita, histórico de aplicações, refeições, água, treinos, peso, medidas, fotos da avaliação, lembretes e backups que o app salvou.</li>
+</ul>
+
+<h2>O que pode ficar guardado</h2>
+<ul>
+<li>Registro mínimo do pedido de exclusão e das compras, por até 6 meses, quando a lei exigir (Marco Civil da Internet e legislação fiscal e do consumidor). Depois é apagado.</li>
+<li>O histórico de pedidos da Google Play fica com a Google, na sua conta Google.</li>
+<li>Arquivos de backup que você mesmo exportou e guardou fora do app ficam com você.</li>
+</ul>
+
+<div class="aviso"><b>Tem assinatura?</b> Apagar a conta <b>não cancela</b> a cobrança da Google Play. Cancele antes em
+Play Store &gt; sua foto &gt; Pagamentos e assinaturas &gt; Assinaturas &gt; TirzaFit. Veja <a href="/cancelamento/">como cancelar</a>.</div>
+
+<script>
+(function () {
+  var URL = 'https://yktmogpfkewnswbiyqtq.supabase.co/rest/v1/rpc/pedir_exclusao';
+  // chave pública (anon) do Supabase: só chama as funções liberadas, protegidas pelas regras do banco
+  var ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlrdG1vZ3Bma2V3bnN3Yml5cXRxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg1MTIyMzcsImV4cCI6MjExNDA4ODIzN30.YEHhhqYLypmxJ1Idt36tQajiJNIz-lvhtf09MLs-nSI';
+  var f = document.getElementById('f'), msg = document.getElementById('msg'), bt = document.getElementById('enviar');
+  function diz(t, cls) { msg.textContent = t; msg.className = cls; }
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if (document.getElementById('site').value) return diz('Pedido recebido.', 'ok');
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return diz('Digite um e-mail válido.', 'erro');
+    bt.disabled = true; diz('Enviando...', '');
+    fetch(URL, {method: 'POST', headers: {apikey: ANON, Authorization: 'Bearer ' + ANON, 'Content-Type': 'application/json'},
+      body: JSON.stringify({p_email: email, p_motivo: document.getElementById('motivo').value})})
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (j && j.ok) { diz('Pedido recebido. Vamos confirmar pelo e-mail ' + email + ' e apagar em até 15 dias.', 'ok'); f.reset(); }
+        else { diz((j && j.erro) || 'Não deu certo. Escreva para tirzafit.app@gmail.com.', 'erro'); bt.disabled = false; }
+      })
+      .catch(function () { diz('Sem conexão. Tente de novo ou escreva para tirzafit.app@gmail.com.', 'erro'); bt.disabled = false; });
+  });
+})();
+</script>
+
+<footer>TirzaFit · NORDESTE CLIMATIZACAO E ENGENHARIA (Estevão Fonseca de Lima) · CNPJ 32.261.634/0001-94 · R. Manoel Justino, 96, Garanhuns-PE, CEP 55298-165 · <a href="mailto:tirzafit.app@gmail.com">tirzafit.app@gmail.com</a><br>
+<a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos de uso</a> · <a href="/cancelamento/">Assinatura e cancelamento</a> · <a href="/excluir-conta/">Excluir conta e dados</a></footer>
+</main></body></html>
