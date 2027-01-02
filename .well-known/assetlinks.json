@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.tirzafit.pro",
+    "sha256_cert_fingerprints": [
+      "D9:F0:ED:4C:74:84:86:01:DB:F5:B2:EF:32:5E:1D:88:E9:83:C7:3F:19:AE:73:9C:D0:13:BB:CC:6D:8A:C2:28"
+    ]
+  }
+}]
